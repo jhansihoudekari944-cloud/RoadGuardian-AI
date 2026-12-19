@@ -1,0 +1,185 @@
+{
+  "note": "Representative simulated demo dataset for IIT Madras CoERS Hackathon 2027 (Theme 01). Coordinates are illustrative rural/highway locations for testing and demo purposes only.",
+  "data_source": "simulated_demo",
+  "corridors": [
+    {
+      "code": "NH-DEMO-01",
+      "name": "Southern Highway Express Stretch (Demo)",
+      "road_type": "national_highway",
+      "base_speed_limit_kmh": 80,
+      "bus_speed_limit_kmh": 65,
+      "lighting_quality": "moderate",
+      "signage_quality": "moderate",
+      "surface_type": "asphalt",
+      "hazards": [
+        {
+          "code": "HZ-BS-001",
+          "name": "Palar Bridge Approach Junction",
+          "hazard_type": "black_spot",
+          "latitude": 12.6955,
+          "longitude": 79.9695,
+          "trigger_radius_m": 300,
+          "recommended_safe_speed_kmh": 50,
+          "severity": "critical",
+          "has_signage": true,
+          "night_visibility": "poor",
+          "historical_incidents": 14,
+          "description": "High-speed merging junction with frequent rear-end collisions and low night lighting.",
+          "recommended_intervention": "Install solar flashing warning beacons, transverse rumble strips, and high-visibility black-spot advance signage at 300 m and 100 m."
+        },
+        {
+          "code": "HZ-CV-001",
+          "name": "Kattankulathur East S-Curve",
+          "hazard_type": "sharp_curve",
+          "latitude": 12.8235,
+          "longitude": 80.0442,
+          "trigger_radius_m": 220,
+          "recommended_safe_speed_kmh": 45,
+          "severity": "high",
+          "has_signage": false,
+          "night_visibility": "poor",
+          "historical_incidents": 8,
+          "description": "Blind double-bend with worn edge markings and reduced sight distance at night.",
+          "recommended_intervention": "Add retro-reflective chevron boards along the outer bend, thermoplastic edge lines, and advance curve warning boards."
+        },
+        {
+          "code": "HZ-BS-002",
+          "name": "Singaperumal Crossing Hotspot",
+          "hazard_type": "black_spot",
+          "latitude": 12.7618,
+          "longitude": 79.9998,
+          "trigger_radius_m": 280,
+          "recommended_safe_speed_kmh": 45,
+          "severity": "critical",
+          "has_signage": true,
+          "night_visibility": "moderate",
+          "historical_incidents": 11,
+          "description": "Heavy bus and two-wheeler cross-traffic near rural market entry.",
+          "recommended_intervention": "Deploy radar speed-display sign, raised pedestrian table, and dedicated bus-bay setback."
+        }
+      ]
+    },
+    {
+      "code": "RR-DEMO-02",
+      "name": "Thiruporur Rural Link Road (Demo)",
+      "road_type": "rural_road",
+      "base_speed_limit_kmh": 60,
+      "bus_speed_limit_kmh": 50,
+      "lighting_quality": "poor",
+      "signage_quality": "poor",
+      "surface_type": "asphalt",
+      "hazards": [
+        {
+          "code": "HZ-SB-001",
+          "name": "Unmarked Canal Culvert Speed Breaker",
+          "hazard_type": "speed_breaker",
+          "latitude": 12.7285,
+          "longitude": 80.1815,
+          "trigger_radius_m": 160,
+          "recommended_safe_speed_kmh": 25,
+          "severity": "high",
+          "has_signage": false,
+          "night_visibility": "poor",
+          "historical_incidents": 6,
+          "description": "Steep unmarked hump just before a narrow culvert causing sudden braking events.",
+          "recommended_intervention": "Repaint with reflective diagonal markings, add advance speed-breaker sign at 100 m, and reshape to IRC-standard rounded profile."
+        },
+        {
+          "code": "HZ-CV-002",
+          "name": "Tank Bund Hairpin Bend",
+          "hazard_type": "sharp_curve",
+          "latitude": 12.7422,
+          "longitude": 80.1930,
+          "trigger_radius_m": 200,
+          "recommended_safe_speed_kmh": 30,
+          "severity": "high",
+          "has_signage": false,
+          "night_visibility": "poor",
+          "historical_incidents": 7,
+          "description": "Tight rural bend along water bund with no street lighting or guard markers.",
+          "recommended_intervention": "Install solar cat-eyes, flexible delineator posts, and reflective chevron signage."
+        }
+      ]
+    },
+    {
+      "code": "VZ-DEMO-03",
+      "name": "Vandalur Village & School Zone (Demo)",
+      "road_type": "school_zone",
+      "base_speed_limit_kmh": 35,
+      "bus_speed_limit_kmh": 30,
+      "lighting_quality": "moderate",
+      "signage_quality": "moderate",
+      "surface_type": "asphalt",
+      "hazards": [
+        {
+          "code": "HZ-SB-002",
+          "name": "Government School Gate Raised Hump",
+          "hazard_type": "speed_breaker",
+          "latitude": 12.8910,
+          "longitude": 80.0815,
+          "trigger_radius_m": 150,
+          "recommended_safe_speed_kmh": 20,
+          "severity": "high",
+          "has_signage": true,
+          "night_visibility": "moderate",
+          "historical_incidents": 4,
+          "description": "Active school crossing with frequent sudden stops during morning and afternoon hours.",
+          "recommended_intervention": "Add high-contrast zebra table markings, flashing amber school-zone LED beacons, and 30 km/h speed limit boards."
+        },
+        {
+          "code": "HZ-BS-003",
+          "name": "Village Market Narrow Curve",
+          "hazard_type": "black_spot",
+          "latitude": 12.8855,
+          "longitude": 80.0760,
+          "trigger_radius_m": 220,
+          "recommended_safe_speed_kmh": 30,
+          "severity": "high",
+          "has_signage": false,
+          "night_visibility": "poor",
+          "historical_incidents": 9,
+          "description": "Pedestrian spill-over combined with limited sight line and parked vehicles.",
+          "recommended_intervention": "Install no-parking shoulder bollards, LED streetlamp upgrades, and rumble-strip speed calming ahead of market."
+        }
+      ]
+    }
+  ],
+  "sample_trips": [
+    {
+      "trip_code": "TRIP-DEMO-001",
+      "corridor_code": "NH-DEMO-01",
+      "vehicle_label": "TN-BUS-204 (Rural Express)",
+      "vehicle_type": "bus",
+      "safety_score": 82.0,
+      "status": "completed",
+      "alerts": [
+        {
+          "hazard_code": "HZ-BS-001",
+          "alert_type": "black_spot_overspeed",
+          "severity": "warning",
+          "current_speed_kmh": 74.0,
+          "safe_speed_kmh": 50.0,
+          "forward_gap_m": 58.0,
+          "recommended_gap_m": 52.0,
+          "driver_message": "Accident-prone zone 250 m ahead. Current speed 74 km/h — slow down to 50 km/h.",
+          "passenger_message": "Approaching a high-caution road section. Please stay seated and keep seatbelts fastened.",
+          "latitude": 12.6942,
+          "longitude": 79.9682
+        },
+        {
+          "hazard_code": "HZ-CV-001",
+          "alert_type": "sharp_curve_warning",
+          "severity": "warning",
+          "current_speed_kmh": 62.0,
+          "safe_speed_kmh": 45.0,
+          "forward_gap_m": 32.0,
+          "recommended_gap_m": 44.0,
+          "driver_message": "Sharp S-curve 180 m ahead. Reduce speed from 62 to 45 km/h and widen gap to 44 m.",
+          "passenger_message": "Sharp curve ahead. Vehicle is slowing down for your safety.",
+          "latitude": 12.8221,
+          "longitude": 80.0431
+        }
+      ]
+    }
+  ]
+}
